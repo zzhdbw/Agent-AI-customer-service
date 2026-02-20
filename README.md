@@ -21,7 +21,7 @@ pip install -i https://pypi.tuna.tsinghua.edu.cn/simple modelscope
 
 ```
 cd data
-bash dowmlaod.sh
+bash download.sh
 ```
 
 ## 快速开始
